@@ -1,0 +1,23 @@
+[package]
+name = "nc1-exporter"
+version = "0.1.0"
+edition = "2024"
+description = "SolidCraft exporter plugin: a steel plate design written as a DSTV NC1 file."
+authors = ["DraftCraft Engineering Ventures {D.E.V.} and contributors"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/DraftCraft-DEV/nc1-export-plugin"
+publish = false
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
+wit-bindgen = "0.63"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
