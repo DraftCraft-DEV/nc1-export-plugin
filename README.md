@@ -13,6 +13,16 @@ give an NC1 → design → NC1 round trip.
 It uses only SolidCraft's public plugin interface (`formats@0.2`), runs in SolidCraft's sandbox with no
 network and no file access of its own, and needs SolidCraft 0.54.0 or later.
 
+## In SolidCraft
+
+![The DSTV NC (NC1) button exports the open plate](docs/images/export.png)
+
+*The DSTV NC (NC1) button exports the open plate*
+
+![The exported file opened again: the same plate](docs/images/reimported.png)
+
+*The exported file opened again: the same plate*
+
 ## Install
 
 1. Download `nc1-exporter.zip` from the [latest release](https://github.com/DraftCraft-DEV/nc1-export-plugin/releases/latest).
