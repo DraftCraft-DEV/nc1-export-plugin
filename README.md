@@ -1,5 +1,7 @@
 # NC1 (DSTV) Exporter
 
+![A plate exported from SolidCraft with the NC1 (DSTV) Exporter and the exported file opened again: the same plate](docs/images/export.gif)
+
 Writes a steel plate designed in SolidCraft as a DSTV NC file (`.nc1`). DSTV NC (NC1) is the file steel fabricators' saws, drills, punches and
 plasma or oxy-fuel cutters read: one plate or one rolled profile with its holes, contours and
 markings, as a detailing program writes it.
