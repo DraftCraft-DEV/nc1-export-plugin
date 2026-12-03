@@ -14,8 +14,12 @@ Every file that is not code, with where it came from and its licence.
 | `tests-data/inspect.json` | saved reply of a SolidCraft read-only command for a made-up plate | original, recorded with SolidCraft 0.54 | MIT OR Apache-2.0 |
 | `tests-data/measure.json` | saved reply of a SolidCraft read-only command for a made-up plate | original, recorded with SolidCraft 0.54 | MIT OR Apache-2.0 |
 | `tests-data/sketch.json` | saved reply of a SolidCraft read-only command for a made-up plate | original, recorded with SolidCraft 0.54 | MIT OR Apache-2.0 |
-| `docs/images/export.png` | screenshot: the dstv nc (nc1) button exports the open plate | original, D.E.V., from SolidCraft 0.54.1 with this plugin and a made-up test plate | MIT OR Apache-2.0 |
-| `docs/images/reimported.png` | screenshot: the exported file opened again: the same plate | original, D.E.V., from SolidCraft 0.54.1 with this plugin and a made-up test plate | MIT OR Apache-2.0 |
+| `docs/images/import-1.png` | walkthrough screenshot, import 1 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
+| `docs/images/import-2.png` | walkthrough screenshot, import 2 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
+| `docs/images/import-3.png` | walkthrough screenshot, import 3 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
+| `docs/images/import-4.png` | walkthrough screenshot, import 4 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
+| `docs/images/export-1.png` | walkthrough screenshot, export 1 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
+| `docs/images/export-2.png` | walkthrough screenshot, export 2 | original, D.E.V., from SolidCraft 0.54.1 with both NC1 plugins and a made-up test plate, captioned | MIT OR Apache-2.0 |
 
 No customer or third-party drawing is kept here. The test plates are made up in the shape the
 DSTV standard describes; they are not copies of any file.
