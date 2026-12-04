@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "nc1-exporter",
+  "name": "NC1 (DSTV) Exporter",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.54.0",
+  "summary": "Writes a steel plate design as a DSTV NC file (.nc1), with arcs, holes, slots and cut-outs.",
+  "description": "README.md",
+  "category": "productivity",
+  "tags": ["dstv", "nc1", "steel", "plates", "fabrication", "cnc"],
+  "permissions": ["commands:document", "commands:sketch", "commands:inspect"],
+  "files": [
+    { "asset": "nc1-exporter.zip", "role": "package" },
+    { "path": "docs/images/export.gif", "role": "image" },
+    { "path": "docs/images/export-1.png", "role": "image" },
+    { "path": "docs/images/export-2.png", "role": "image" }
+  ]
+}
