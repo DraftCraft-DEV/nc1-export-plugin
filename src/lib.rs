@@ -1,4 +1,4 @@
-// Copyright (c) 2026 DraftCraft Engineering Ventures {D.E.V.} and contributors.
+// Copyright (c) 2026 Design Engineering Ventures {D.E.V.} and contributors.
 // SPDX-License-Identifier: MIT OR Apache-2.0
 
 //! The NC1 exporter: writes the open design as a DSTV NC file, when the design is a steel plate
